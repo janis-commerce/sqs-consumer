@@ -37,7 +37,7 @@ types/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # debug function
 debug.js
+config.bat
